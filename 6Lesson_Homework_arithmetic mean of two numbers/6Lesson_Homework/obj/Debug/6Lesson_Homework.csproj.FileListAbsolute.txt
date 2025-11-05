@@ -1,0 +1,16 @@
+D:\C# проекты\6Lesson_Homework\6Lesson_Homework\bin\Debug\6Lesson_Homework.exe.config
+D:\C# проекты\6Lesson_Homework\6Lesson_Homework\bin\Debug\6Lesson_Homework.exe
+D:\C# проекты\6Lesson_Homework\6Lesson_Homework\bin\Debug\6Lesson_Homework.pdb
+D:\C# проекты\6Lesson_Homework\6Lesson_Homework\obj\Debug\6Lesson_Homework.csproj.AssemblyReference.cache
+D:\C# проекты\6Lesson_Homework\6Lesson_Homework\obj\Debug\6Lesson_Homework.csproj.CoreCompileInputs.cache
+D:\C# проекты\6Lesson_Homework\6Lesson_Homework\obj\Debug\6Lesson_Homework.exe
+D:\C# проекты\6Lesson_Homework\6Lesson_Homework\obj\Debug\6Lesson_Homework.pdb
+D:\C# проекты\6Lesson_Homework\6Lesson_Homework\obj\Debug\6Lesson_Homework.exe.config
+D:\C# проекты\6Lesson_Homework_first\6Lesson_Homework\bin\Debug\6Lesson_Homework.exe.config
+D:\C# проекты\6Lesson_Homework_first\6Lesson_Homework\bin\Debug\6Lesson_Homework.exe
+D:\C# проекты\6Lesson_Homework_first\6Lesson_Homework\bin\Debug\6Lesson_Homework.pdb
+D:\C# проекты\6Lesson_Homework_first\6Lesson_Homework\obj\Debug\6Lesson_Homework.csproj.AssemblyReference.cache
+D:\C# проекты\6Lesson_Homework_first\6Lesson_Homework\obj\Debug\6Lesson_Homework.exe.config
+D:\C# проекты\6Lesson_Homework_first\6Lesson_Homework\obj\Debug\6Lesson_Homework.csproj.CoreCompileInputs.cache
+D:\C# проекты\6Lesson_Homework_first\6Lesson_Homework\obj\Debug\6Lesson_Homework.exe
+D:\C# проекты\6Lesson_Homework_first\6Lesson_Homework\obj\Debug\6Lesson_Homework.pdb

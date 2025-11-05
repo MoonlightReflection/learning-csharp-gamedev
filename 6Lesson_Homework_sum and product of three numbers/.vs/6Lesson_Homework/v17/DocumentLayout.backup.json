@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\C# \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\6Lesson_Homework_second\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8BD227AC-D1DA-407F-8D6F-893D6EE1FA40}|6Lesson_Homework\\6Lesson_Homework.csproj|d:\\c# \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\6lesson_homework_second\\6lesson_homework\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BD227AC-D1DA-407F-8D6F-893D6EE1FA40}|6Lesson_Homework\\6Lesson_Homework.csproj|solutionrelative:6lesson_homework\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\C# \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\6Lesson_Homework_second\\6Lesson_Homework\\Program.cs",
+              "RelativeDocumentMoniker": "6Lesson_Homework\\Program.cs",
+              "ToolTip": "D:\\C# \u043F\u0440\u043E\u0435\u043A\u0442\u044B\\6Lesson_Homework_second\\6Lesson_Homework\\Program.cs",
+              "RelativeToolTip": "6Lesson_Homework\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABgAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T10:33:01.161Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
